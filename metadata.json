@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Suraksha",
+  "description": "National public safety and authorized security coordination platform for India with Citizen SOS, consent-based sharing, verified alerts, and role-based dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
